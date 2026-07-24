@@ -1,6 +1,6 @@
 {
   "appId": "com.midnightdowns.app",
-  "appName": "Midnight Downs",
+  "appName": "リクバース連携RPG/カジノアプリ",
   "webDir": "www",
   "server": {
     "url": "https://bot-hx34.onrender.com/?app=1",
