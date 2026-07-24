@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Midnight Downs</string>
+    <string name="title_activity_main">Midnight Downs</string>
+    <string name="package_name">com.midnightdowns.app</string>
+    <string name="custom_url_scheme">com.midnightdowns.app</string>
+</resources>

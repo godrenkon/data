@@ -1,0 +1,17 @@
+{
+	"appId": "com.midnightdowns.app",
+	"appName": "Midnight Downs",
+	"webDir": "www",
+	"server": {
+		"url": "https://bot-hx34.onrender.com/?app=1",
+		"cleartext": false,
+		"allowNavigation": [
+			"bot-hx34.onrender.com",
+			"discord.com",
+			"discordapp.com"
+		]
+	},
+	"android": {
+		"allowMixedContent": false
+	}
+}
