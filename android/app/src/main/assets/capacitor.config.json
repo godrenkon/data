@@ -1,17 +1,17 @@
 {
-	"appId": "com.midnightdowns.app",
-	"appName": "Midnight Downs",
-	"webDir": "www",
-	"server": {
-		"url": "https://bot-hx34.onrender.com/?app=1",
-		"cleartext": false,
-		"allowNavigation": [
-			"bot-hx34.onrender.com",
-			"discord.com",
-			"discordapp.com"
-		]
-	},
-	"android": {
-		"allowMixedContent": false
-	}
+  "appId": "com.midnightdowns.app",
+  "appName": "Midnight Downs",
+  "webDir": "www",
+  "server": {
+    "url": "https://bot-ry4s.onrender.com/?app=1",
+    "cleartext": false,
+    "allowNavigation": [
+      "bot-ry4s.onrender.com",
+      "discord.com",
+      "discordapp.com"
+    ]
+  },
+  "android": {
+    "allowMixedContent": false
+  }
 }
