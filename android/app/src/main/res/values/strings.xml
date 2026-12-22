@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">リクバース連携RPG/カジノアプリ</string>
-    <string name="title_activity_main">リクバース連携RPG/カジノアプリ</string>
-    <string name="package_name">com.midnightdowns.app</string>
-    <string name="custom_url_scheme">com.midnightdowns.app</string>
-</resources>
